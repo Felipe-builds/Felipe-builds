@@ -9,27 +9,26 @@
       <feComponentTransfer><feFuncA type="table" tableValues="0 0.03"/></feComponentTransfer>
     </filter>
 
-    <!-- Glow filters -->
     <filter id="neonGlow" x="-50%" y="-50%" width="200%" height="200%">
       <feGaussianBlur stdDeviation="5" result="b1"/>
       <feGaussianBlur stdDeviation="10" result="b2"/>
       <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+
     <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
       <feGaussianBlur stdDeviation="2.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
+
     <filter id="pillGlow" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="3.5" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
 
-    <!-- Scanline -->
     <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
       <rect width="4" height="1" fill="rgba(0,0,0,0.1)"/>
     </pattern>
 
-    <!-- ====== GRADIENTS ====== -->
     <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F97316">
         <animate attributeName="stop-color" values="#F97316;#FB923C;#F97316" dur="5s" repeatCount="indefinite"/>
@@ -54,7 +53,6 @@
       </stop>
     </linearGradient>
 
-    <!-- Background glows -->
     <radialGradient id="bgGlow1" cx="0.15" cy="0.3" r="0.5">
       <stop offset="0%" stop-color="#F97316" stop-opacity="0.08"/>
       <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
@@ -68,7 +66,6 @@
       <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- Border shimmer -->
     <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="rgba(249,115,22,0.35)"/>
       <stop offset="25%" stop-color="rgba(249,115,22,0.15)"/>
@@ -79,13 +76,11 @@
       <animate attributeName="x2" values="1;0;1" dur="7s" repeatCount="indefinite"/>
     </linearGradient>
 
-    <!-- Glass reflection -->
     <linearGradient id="glassReflection" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="rgba(255,255,255,0.04)"/>
       <stop offset="45%" stop-color="rgba(255,255,255,0)"/>
     </linearGradient>
 
-    <!-- Particles -->
     <radialGradient id="particleGrad">
       <stop offset="0%" stop-color="#F97316" stop-opacity="0.7"/>
       <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
@@ -95,29 +90,27 @@
       <stop offset="100%" stop-color="#FB923C" stop-opacity="0"/>
     </radialGradient>
 
-    <!-- ====== ASCII REVEAL CLIP PATHS (16 rows) ====== -->
-    <clipPath id="ar1"><rect x="30" y="150" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.9s" begin="0.3s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar2"><rect x="30" y="168" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.9s" begin="0.65s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar3"><rect x="30" y="186" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1s" begin="1.0s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar4"><rect x="30" y="204" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.95s" begin="1.35s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar5"><rect x="30" y="222" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.05s" begin="1.7s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar6"><rect x="30" y="240" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.1s" begin="2.05s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar7"><rect x="30" y="258" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.9s" begin="2.4s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar8"><rect x="30" y="276" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.0s" begin="2.75s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar9"><rect x="30" y="294" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.05s" begin="3.1s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar10"><rect x="30" y="312" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.0s" begin="3.45s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar11"><rect x="30" y="330" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.05s" begin="3.8s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar12"><rect x="30" y="348" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.0s" begin="4.15s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar13"><rect x="30" y="366" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="1.05s" begin="4.5s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar14"><rect x="30" y="384" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.95s" begin="4.85s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar15"><rect x="30" y="402" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.9s" begin="5.2s" fill="freeze"/></rect></clipPath>
-    <clipPath id="ar16"><rect x="30" y="420" width="0" height="18"><animate attributeName="width" from="0" to="400" dur="0.95s" begin="5.55s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar1"><rect x="30" y="138" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="0.3s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar2"><rect x="30" y="158" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="0.65s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar3"><rect x="30" y="178" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="1.0s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar4"><rect x="30" y="198" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1.1s" begin="1.35s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar5"><rect x="30" y="218" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="1.7s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar6"><rect x="30" y="238" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1.2s" begin="2.05s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar7"><rect x="30" y="258" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="2.4s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar8"><rect x="30" y="278" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="0.9s" begin="2.75s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar9"><rect x="30" y="298" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1.1s" begin="3.1s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar10"><rect x="30" y="318" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="3.45s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar11"><rect x="30" y="338" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1.2s" begin="3.8s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar12"><rect x="30" y="358" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="0.9s" begin="4.15s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar13"><rect x="30" y="378" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="4.5s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar14"><rect x="30" y="398" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1.1s" begin="4.85s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar15"><rect x="30" y="418" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="0.9s" begin="5.2s" fill="freeze"/></rect></clipPath>
+    <clipPath id="ar16"><rect x="30" y="438" width="0" height="20"><animate attributeName="width" from="0" to="430" dur="1s" begin="5.55s" fill="freeze"/></rect></clipPath>
   </defs>
 
-  <!-- ====== BACKGROUND ====== -->
+  <!-- === BACKGROUND === -->
   <rect width="1180" height="610" rx="20" fill="#0B0F14"/>
 
-  <!-- Floating background glows -->
   <rect width="1180" height="610" rx="20" fill="url(#bgGlow1)">
     <animateTransform attributeName="transform" type="translate" values="0,0;-25,-15;15,10;0,0" dur="12s" repeatCount="indefinite"/>
   </rect>
@@ -160,136 +153,119 @@
     <animate attributeName="opacity" values="0;0.5;0" dur="5.5s" repeatCount="indefinite"/>
   </rect>
 
-  <!-- Noise overlay -->
+  <!-- Noise -->
   <rect width="1180" height="610" rx="20" filter="url(#noise)" opacity="0.45" pointer-events="none"/>
 
   <!-- Border shimmer -->
   <rect x="1" y="1" width="1178" height="608" rx="19" fill="none" stroke="url(#borderGrad)" stroke-width="1.5" opacity="0.55"/>
 
-  <!-- ====== LEFT PANEL — ASCII FENCER ====== -->
+  <!-- === LEFT PANEL — ASCII FENCER === -->
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.15s" fill="freeze"/></g>
 
   <rect x="24" y="24" width="430" height="562" rx="16" fill="#131820" fill-opacity="0.65" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
   <rect x="24" y="24" width="430" height="280" rx="16" fill="url(#glassReflection)"/>
 
   <g>
-    <animateTransform attributeName="transform" type="translate" values="0,0;0,-6;0,0;0,6;0,0" dur="7s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform" type="translate" values="0,0;0,-5;0,0;0,5;0,0" dur="7s" repeatCount="indefinite"/>
 
-    <!-- ASCII label -->
-    <text x="239" y="108" text-anchor="middle" font-family="'DM Mono','Courier New',monospace" font-size="10" fill="#7A8899" letter-spacing="3" opacity="0">
+    <text x="239" y="104" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#7A8899" letter-spacing="3" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.4s" fill="freeze"/>
-      ═══ FENCER.ID ═══
+      ═══ FENCER.LOG ═══
     </text>
 
-    <g font-family="'DM Mono','Courier New',monospace" font-size="10" fill="url(#asciiGrad)" text-anchor="middle" filter="url(#neonGlow)" xml:space="preserve">
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" fill="url(#asciiGrad)" text-anchor="middle" filter="url(#neonGlow)" text-rendering="geometricPrecision">
 
-      <!-- Row 0: top border -->
-      <text x="239" y="150" clip-path="url(#ar1)" opacity="0">
+      <text x="239" y="140" clip-path="url(#ar1)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="0.3s" fill="freeze"/>
         ╔════════════════════════════════╗
       </text>
-      <!-- Row 1: empty -->
-      <text x="239" y="168" clip-path="url(#ar2)" opacity="0">
+      <text x="239" y="160" clip-path="url(#ar2)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="0.65s" fill="freeze"/>
-        ║                                ║
+        ║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 2: mask top -->
-      <text x="239" y="186" clip-path="url(#ar3)" opacity="0">
+      <text x="239" y="180" clip-path="url(#ar3)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="1.0s" fill="freeze"/>
-        ║         ▄▄▄▄                   ║
+        ║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;▄▄▄▄&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 3: mask face -->
-      <text x="239" y="204" clip-path="url(#ar4)" opacity="0">
+      <text x="239" y="200" clip-path="url(#ar4)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="1.35s" fill="freeze"/>
-        ║        ██████▌                 ║
+        ║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██████▌&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 4: back arm + shoulder + weapon arm -->
-      <text x="239" y="222" clip-path="url(#ar5)" opacity="0">
+      <text x="239" y="220" clip-path="url(#ar5)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="1.7s" fill="freeze"/>
-        ║  ▄▄▄▄██████████▄               ║
+        ║&#160;&#160;▄▄▄▄██████████▄&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 5: torso → hand → guard → blade → tip flicks up -->
       <text x="239" y="240" clip-path="url(#ar6)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="2.05s" fill="freeze"/>
-        ║  ▀▀▀█████████████)══════════╗  ║
+        ║&#160;&#160;▀▀▀█████████████)══════════╗&#160;&#160;║
       </text>
-      <!-- Row 6: core body -->
-      <text x="239" y="258" clip-path="url(#ar7)" opacity="0">
+      <text x="239" y="260" clip-path="url(#ar7)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="2.4s" fill="freeze"/>
-        ║       ████████▀                ║
+        ║&#160;&#160;&#160;&#160;&#160;&#160;&#160;████████▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 7: lower torso -->
-      <text x="239" y="276" clip-path="url(#ar8)" opacity="0">
+      <text x="239" y="280" clip-path="url(#ar8)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="2.75s" fill="freeze"/>
-        ║      ▄██████▀                  ║
+        ║&#160;&#160;&#160;&#160;&#160;&#160;▄██████▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 8: hips split -->
-      <text x="239" y="294" clip-path="url(#ar9)" opacity="0">
+      <text x="239" y="300" clip-path="url(#ar9)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="3.1s" fill="freeze"/>
-        ║     ▄███▀   ▀███▄              ║
+        ║&#160;&#160;&#160;&#160;&#160;▄███▀&#160;&#160;&#160;▀███▄&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 9: back leg extends -->
-      <text x="239" y="312" clip-path="url(#ar10)" opacity="0">
+      <text x="239" y="320" clip-path="url(#ar10)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="3.45s" fill="freeze"/>
-        ║    ▄██▀       ███▄             ║
+        ║&#160;&#160;&#160;&#160;▄██▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;███▄&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 10: deep lunge opening -->
-      <text x="239" y="330" clip-path="url(#ar11)" opacity="0">
+      <text x="239" y="340" clip-path="url(#ar11)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="3.8s" fill="freeze"/>
-        ║   ▄██▀          ███▄           ║
+        ║&#160;&#160;&#160;▄██▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;███▄&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 11: lunge deepens -->
-      <text x="239" y="348" clip-path="url(#ar12)" opacity="0">
+      <text x="239" y="360" clip-path="url(#ar12)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="4.15s" fill="freeze"/>
-        ║  ▄██▀             ██▌          ║
+        ║&#160;&#160;▄██▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██▌&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 12: front shin -->
-      <text x="239" y="366" clip-path="url(#ar13)" opacity="0">
+      <text x="239" y="380" clip-path="url(#ar13)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="4.5s" fill="freeze"/>
-        ║ ▄███▀             ██▌          ║
+        ║&#160;▄███▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;██▌&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 13: feet planted -->
-      <text x="239" y="384" clip-path="url(#ar14)" opacity="0">
+      <text x="239" y="400" clip-path="url(#ar14)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="4.85s" fill="freeze"/>
-        ║ ▀▀▀               ▀▀▀          ║
+        ║&#160;▀▀▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;▀▀▀&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 14: empty -->
-      <text x="239" y="402" clip-path="url(#ar15)" opacity="0">
+      <text x="239" y="420" clip-path="url(#ar15)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="5.2s" fill="freeze"/>
-        ║                                ║
+        ║&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;║
       </text>
-      <!-- Row 15: bottom border -->
-      <text x="239" y="420" clip-path="url(#ar16)" opacity="0">
+      <text x="239" y="440" clip-path="url(#ar16)" opacity="0">
         <animate attributeName="opacity" from="0" to="1" dur="0.05s" begin="5.55s" fill="freeze"/>
         ╚════════════════════════════════╝
       </text>
 
       <!-- Blinking cursor -->
-      <text x="268" y="442" font-size="12" fill="#F97316" opacity="0">
-        ▌<animate attributeName="opacity" values="0;1;0" dur="0.9s" begin="5.8s" repeatCount="indefinite"/>
+      <text x="290" y="458" font-size="13" fill="#F97316" opacity="0">
+        ▌<animate attributeName="opacity" values="0;1;0" dur="0.9s" begin="6s" repeatCount="indefinite"/>
       </text>
     </g>
 
     <!-- Identity footer -->
-    <text x="70" y="525" font-family="'DM Mono','Courier New',monospace" font-size="9" fill="#7A8899" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.5" dur="0.4s" begin="6.2s" fill="freeze"/>
+    <text x="70" y="525" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9" fill="#7A8899" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.5" dur="0.4s" begin="6.5s" fill="freeze"/>
       &lt;identity.root&gt;
     </text>
-    <text x="70" y="540" font-family="'DM Mono','Courier New',monospace" font-size="9" fill="#5A6676" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.45" dur="0.4s" begin="6.4s" fill="freeze"/>
+    <text x="70" y="540" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9" fill="#5A6676" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.45" dur="0.4s" begin="6.7s" fill="freeze"/>
       github.com/Felipe-builds
     </text>
-    <text x="70" y="555" font-family="'DM Mono','Courier New',monospace" font-size="9" fill="#5A6676" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.4" dur="0.4s" begin="6.6s" fill="freeze"/>
+    <text x="70" y="555" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9" fill="#5A6676" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.4" dur="0.4s" begin="6.9s" fill="freeze"/>
       felipebuilds.dev
     </text>
-    <text x="70" y="570" font-family="'DM Mono','Courier New',monospace" font-size="9" fill="#7A8899" opacity="0">
-      <animate attributeName="opacity" from="0" to="0.5" dur="0.4s" begin="6.8s" fill="freeze"/>
+    <text x="70" y="570" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="9" fill="#7A8899" opacity="0">
+      <animate attributeName="opacity" from="0" to="0.5" dur="0.4s" begin="7.1s" fill="freeze"/>
       &lt;/identity.root&gt;
     </text>
   </g>
 
-  <!-- ====== RIGHT PANEL — TERMINAL ====== -->
+  <!-- === RIGHT PANEL — TERMINAL === -->
   <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.5s" begin="0.3s" fill="freeze"/></g>
 
   <rect x="470" y="24" width="686" height="562" rx="16" fill="#131820" fill-opacity="0.75" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
@@ -301,20 +277,18 @@
   <circle cx="494" cy="45" r="5.5" fill="#EF4444" opacity="0.75"/>
   <circle cx="512" cy="45" r="5.5" fill="#F59E0B" opacity="0.75"/>
   <circle cx="530" cy="45" r="5.5" fill="#10B981" opacity="0.75"/>
-  <text x="813" y="50" text-anchor="middle" font-family="'DM Mono','Menlo','Courier New',monospace" font-size="10.5" fill="#7A8899" letter-spacing="1">
+  <text x="813" y="50" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10.5" fill="#7A8899" letter-spacing="1">
     felipe@dev — zsh — 80×24
   </text>
 
-  <!-- ====== TERMINAL CONTENT ====== -->
-
   <!-- Greeting -->
-  <text x="500" y="102" font-family="'DM Mono','Menlo','Courier New',monospace" font-size="14" fill="#10B981" font-weight="bold" opacity="0">
+  <text x="500" y="102" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="14" fill="#10B981" font-weight="bold" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.5s" fill="freeze"/>
     ❯ Hi 👋
   </text>
 
   <!-- I'm line -->
-  <text x="500" y="130" font-family="'DM Mono','Menlo','Courier New',monospace" font-size="14" fill="#7A8899" opacity="0">
+  <text x="500" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="14" fill="#7A8899" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="0.8s" fill="freeze"/>
     ❯ I'm
     <tspan font-weight="bold" fill="#E2E8F0"> Felipe Costa</tspan>
@@ -325,13 +299,13 @@
   </text>
 
   <!-- Divider -->
-  <text x="500" y="153" font-family="'DM Mono',monospace" font-size="11" fill="#3A4556" opacity="0">
+  <text x="500" y="153" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" fill="#3A4556" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="1s" fill="freeze"/>
     ─────────────────────────────────────────
   </text>
 
-  <!-- Typing roles -->
-  <g font-family="'DM Mono','Menlo','Courier New',monospace" font-size="13.5" fill="#F97316">
+  <!-- Rotating roles -->
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="13.5" fill="#F97316">
     <text x="500" y="178" opacity="0">
       <animate attributeName="opacity" values="0;0;1;1;1;1;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0;0" dur="10s" begin="1.3s" repeatCount="indefinite"/>
       Games Developer
@@ -355,53 +329,53 @@
   </g>
 
   <!-- Divider -->
-  <text x="500" y="203" font-family="'DM Mono',monospace" font-size="11" fill="#3A4556" opacity="0">
+  <text x="500" y="203" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" fill="#3A4556" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="2.2s" fill="freeze"/>
     ─────────────────────────────────────────
   </text>
 
   <!-- Info lines -->
-  <g font-family="'DM Mono','Menlo','Courier New',monospace" font-size="11.5">
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="11.5">
     <text x="500" y="228" fill="#7A8899" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.5s" fill="freeze"/>
-      📍 <tspan fill="#7A8899">Location</tspan>    <tspan fill="#E2E8F0">Yorkshire, England</tspan>
+      📍 Location     Yorkshire, England
     </text>
     <text x="500" y="250" fill="#7A8899" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="2.8s" fill="freeze"/>
-      🎓 <tspan fill="#7A8899">Education</tspan>   <tspan fill="#E2E8F0">Games Development (L3), Leeds City College</tspan>
+      🎓 Education    Games Development (L3), Leeds City College
     </text>
     <text x="500" y="272" fill="#7A8899" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.1s" fill="freeze"/>
-      🎯 <tspan fill="#7A8899">Focus</tspan>       <tspan fill="#E2E8F0">Physics-driven, fast-feeling games in Godot 4</tspan>
+      🎯 Focus        Physics-driven, fast-feeling games in Godot 4
     </text>
     <text x="500" y="294" fill="#7A8899" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.4s" fill="freeze"/>
-      🌐 <tspan fill="#7A8899">Portfolio</tspan>   <tspan fill="#F97316">felipebuilds.dev</tspan>
+      🌐 Portfolio    felipebuilds.dev
     </text>
     <text x="500" y="316" fill="#7A8899" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.3s" begin="3.7s" fill="freeze"/>
-      ✉️  <tspan fill="#7A8899">Contact</tspan>    <tspan fill="#F97316">felipe@francodacosta.com</tspan>
+      ✉️ Contact     felipe@francodacosta.com
     </text>
   </g>
 
   <!-- Divider -->
-  <text x="500" y="340" font-family="'DM Mono',monospace" font-size="11" fill="#3A4556" opacity="0">
+  <text x="500" y="340" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" fill="#3A4556" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4s" fill="freeze"/>
     ─────────────────────────────────────────
   </text>
 
   <!-- Skills label -->
-  <text x="500" y="362" font-family="'DM Mono','Menlo','Courier New',monospace" font-size="10.5" fill="#7A8899" opacity="0">
+  <text x="500" y="362" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10.5" fill="#7A8899" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.2s" fill="freeze"/>
     ❯ Toolkit
   </text>
 
-  <!-- ====== SKILL PILLS ROW 1 ====== -->
+  <!-- === SKILL PILLS ROW 1 === -->
   <g filter="url(#pillGlow)">
     <rect x="500" y="372" width="78" height="25" rx="12.5" fill="rgba(249,115,22,0.12)" stroke="rgba(249,115,22,0.25)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.4s" fill="freeze"/>
     </rect>
-    <text x="539" y="389" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="539" y="389" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.5s" fill="freeze"/>
       Godot 4
     </text>
@@ -409,7 +383,7 @@
     <rect x="588" y="372" width="95" height="25" rx="12.5" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.2)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.5s" fill="freeze"/>
     </rect>
-    <text x="635" y="389" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="635" y="389" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.6s" fill="freeze"/>
       Unreal Engine
     </text>
@@ -417,7 +391,7 @@
     <rect x="693" y="372" width="78" height="25" rx="12.5" fill="rgba(249,115,22,0.12)" stroke="rgba(249,115,22,0.25)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.6s" fill="freeze"/>
     </rect>
-    <text x="732" y="389" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="732" y="389" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.7s" fill="freeze"/>
       GDScript
     </text>
@@ -425,7 +399,7 @@
     <rect x="781" y="372" width="85" height="25" rx="12.5" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.2)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.7s" fill="freeze"/>
     </rect>
-    <text x="823" y="389" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="823" y="389" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.8s" fill="freeze"/>
       Blueprints
     </text>
@@ -433,18 +407,18 @@
     <rect x="876" y="372" width="56" height="25" rx="12.5" fill="rgba(249,115,22,0.12)" stroke="rgba(249,115,22,0.25)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.8s" fill="freeze"/>
     </rect>
-    <text x="904" y="389" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="904" y="389" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="4.9s" fill="freeze"/>
       Git
     </text>
   </g>
 
-  <!-- ====== SKILL PILLS ROW 2 ====== -->
+  <!-- === SKILL PILLS ROW 2 === -->
   <g filter="url(#pillGlow)">
     <rect x="500" y="405" width="85" height="25" rx="12.5" fill="rgba(249,115,22,0.08)" stroke="rgba(249,115,22,0.18)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5s" fill="freeze"/>
     </rect>
-    <text x="542" y="422" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#F97316" font-weight="bold" opacity="0">
+    <text x="542" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#F97316" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.1s" fill="freeze"/>
       JavaScript
     </text>
@@ -452,7 +426,7 @@
     <rect x="595" y="405" width="70" height="25" rx="12.5" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.2)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.1s" fill="freeze"/>
     </rect>
-    <text x="630" y="422" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="630" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.2s" fill="freeze"/>
       Python
     </text>
@@ -460,7 +434,7 @@
     <rect x="675" y="405" width="88" height="25" rx="12.5" fill="rgba(249,115,22,0.08)" stroke="rgba(249,115,22,0.18)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.2s" fill="freeze"/>
     </rect>
-    <text x="719" y="422" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#F97316" font-weight="bold" opacity="0">
+    <text x="719" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#F97316" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.3s" fill="freeze"/>
       HTML &amp; CSS
     </text>
@@ -468,7 +442,7 @@
     <rect x="773" y="405" width="95" height="25" rx="12.5" fill="rgba(249,115,22,0.1)" stroke="rgba(249,115,22,0.2)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.3s" fill="freeze"/>
     </rect>
-    <text x="820" y="422" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
+    <text x="820" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#FB923C" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.4s" fill="freeze"/>
       FPS Design
     </text>
@@ -476,58 +450,57 @@
     <rect x="878" y="405" width="100" height="25" rx="12.5" fill="rgba(249,115,22,0.08)" stroke="rgba(249,115,22,0.18)" stroke-width="0.8" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.4s" fill="freeze"/>
     </rect>
-    <text x="928" y="422" text-anchor="middle" font-family="'DM Mono','Menlo',sans-serif" font-size="10" fill="#F97316" font-weight="bold" opacity="0">
+    <text x="928" y="422" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="10" fill="#F97316" font-weight="bold" opacity="0">
       <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.5s" fill="freeze"/>
       Level Design
     </text>
   </g>
 
   <!-- Divider -->
-  <text x="500" y="456" font-family="'DM Mono',monospace" font-size="11" fill="#3A4556" opacity="0">
+  <text x="500" y="456" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="11" fill="#3A4556" opacity="0">
     <animate attributeName="opacity" from="0" to="1" dur="0.25s" begin="5.7s" fill="freeze"/>
     ─────────────────────────────────────────
   </text>
 
-  <!-- ====== SOCIAL ICONS (clickable) ====== -->
+  <!-- === SOCIAL ICONS === -->
   <g filter="url(#softGlow)">
     <!-- GitHub -->
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="6s" fill="freeze"/></g>
     <a href="https://github.com/Felipe-builds" target="_blank">
       <circle cx="536" cy="498" r="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-      <text x="536" y="504" text-anchor="middle" font-family="'DM Mono',monospace" font-size="16" fill="#E2E8F0">⌥</text>
-      <text x="536" y="526" text-anchor="middle" font-family="'DM Mono',monospace" font-size="8.5" fill="#7A8899">GitHub</text>
+      <text x="536" y="504" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="16" fill="#E2E8F0">⌥</text>
+      <text x="536" y="526" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="8.5" fill="#7A8899">GitHub</text>
     </a>
 
     <!-- LinkedIn -->
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="6.2s" fill="freeze"/></g>
     <a href="https://www.linkedin.com/in/felipe-franco-da-costa-ab75b3418/" target="_blank">
       <circle cx="626" cy="498" r="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-      <text x="626" y="504" text-anchor="middle" font-family="'DM Mono',monospace" font-size="16" fill="#E2E8F0">in</text>
-      <text x="626" y="526" text-anchor="middle" font-family="'DM Mono',monospace" font-size="8.5" fill="#7A8899">LinkedIn</text>
+      <text x="626" y="504" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="16" fill="#E2E8F0">in</text>
+      <text x="626" y="526" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="8.5" fill="#7A8899">LinkedIn</text>
     </a>
 
     <!-- Portfolio -->
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="6.4s" fill="freeze"/></g>
     <a href="https://www.felipebuilds.dev" target="_blank">
       <circle cx="716" cy="498" r="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-      <text x="716" y="504" text-anchor="middle" font-family="'DM Mono',monospace" font-size="16" fill="#F97316">◆</text>
-      <text x="716" y="526" text-anchor="middle" font-family="'DM Mono',monospace" font-size="8.5" fill="#7A8899">Portfolio</text>
+      <text x="716" y="504" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="16" fill="#F97316">◆</text>
+      <text x="716" y="526" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="8.5" fill="#7A8899">Portfolio</text>
     </a>
 
     <!-- Email -->
     <g opacity="0"><animate attributeName="opacity" from="0" to="1" dur="0.35s" begin="6.6s" fill="freeze"/></g>
     <a href="mailto:felipe@francodacosta.com">
       <circle cx="806" cy="498" r="18" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
-      <text x="806" y="504" text-anchor="middle" font-family="'DM Mono',monospace" font-size="16" fill="#E2E8F0">@</text>
-      <text x="806" y="526" text-anchor="middle" font-family="'DM Mono',monospace" font-size="8.5" fill="#7A8899">Email</text>
+      <text x="806" y="504" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="16" fill="#E2E8F0">@</text>
+      <text x="806" y="526" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="8.5" fill="#7A8899">Email</text>
     </a>
   </g>
 
   <!-- Bottom prompt -->
-  <text x="500" y="568" font-family="'DM Mono','Menlo','Courier New',monospace" font-size="12.5" fill="#F97316" opacity="0">
+  <text x="500" y="568" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,'Liberation Mono','Courier New',monospace" font-size="12.5" fill="#F97316" opacity="0">
     <animate attributeName="opacity" from="0" to="0.65" dur="0.4s" begin="6.8s" fill="freeze"/>
-    ❯
-    <tspan fill="#7A8899"> ./explore.sh</tspan>
+    ❯ ./explore.sh
     <tspan fill="#F97316">
       <animate attributeName="opacity" values="1;0;1" dur="0.75s" begin="7.2s" repeatCount="indefinite"/>
       ▌
