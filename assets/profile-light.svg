@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="706" viewBox="0 0 900 706" role="img" aria-labelledby="title desc">
+<title id="title">Identity, toolkit and interests</title>
+<desc id="desc">Felipe Costa’s profile: learning and developing myself. Full text is available in the README’s expandable text version.</desc>
+<style>/* Static defaults are intentional: readable without animation support. */
+.interest { opacity: 0; } .interest-0 { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .pulse { animation: pulse 3.6s ease-in-out infinite; }
+  .cursor { animation: blink 1.4s steps(1,end) infinite; }
+  .interest { animation: rotate 16s linear infinite; }
+  .interest-0 { animation-delay: 0s; }
+  .interest-1 { animation-delay: -12s; }
+  .interest-2 { animation-delay: -8s; }
+  .interest-3 { animation-delay: -4s; }
+}
+@keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
+@keyframes blink { 0%,65% { opacity: 1; } 66%,100% { opacity: 0; } }
+@keyframes rotate { 0%,22% { opacity: 1; } 24%,100% { opacity: 0; } }
+</style>
+<rect x="1" y="1" width="898" height="704" fill="#f5dfb9" stroke="#a85d4f"/>
+<rect x="1" y="1" width="898" height="4" fill="#ff5123"/>
+<text x="26" y="27" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700">01 / IDENTITY.ROOT</text>
+<text x="874" y="27" font-family="Courier New, Liberation Mono, monospace" font-size="13" fill="#380a12" text-anchor="end">WHOAMI</text>
+<text x="24" y="69" font-family="Georgia, Times New Roman, Liberation Serif, serif" font-size="37" fill="#26060b" text-anchor="start" font-style="italic" font-weight="700">Because imagining it</text>
+<text x="24" y="106" font-family="Georgia, Times New Roman, Liberation Serif, serif" font-size="37" fill="#26060b" text-anchor="start" font-style="italic" font-weight="700">isn&#x27;t quite enough.</text>
+<text x="27" y="137" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">I like making things exactly as I imagine them. Unfortunately,</text>
+<text x="27" y="158" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">imagination rarely comes with an instruction manual.</text>
+<text x="27" y="179" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">Programming, design and storytelling are simply different ways</text>
+<text x="27" y="200" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">of making those ideas real.</text>
+<path d="M602 46L602 201" stroke="#a85d4f"/>
+<rect x="619" y="45" width="255" height="157" fill="#f5dfb9" stroke="#a85d4f"/>
+<text x="631" y="62" font-family="Courier New, Liberation Mono, monospace" font-size="11" fill="#525d0b" text-anchor="start" font-weight="700">BASED IN</text>
+<text x="631" y="79" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Yorkshire, England</text>
+<text x="631" y="98" font-family="Courier New, Liberation Mono, monospace" font-size="11" fill="#525d0b" text-anchor="start" font-weight="700">EDUCATION</text>
+<text x="631" y="115" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Leeds City College</text>
+<text x="631" y="134" font-family="Courier New, Liberation Mono, monospace" font-size="11" fill="#525d0b" text-anchor="start" font-weight="700">STUDYING</text>
+<text x="631" y="151" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Level 3 Games Development</text>
+<text x="631" y="170" font-family="Courier New, Liberation Mono, monospace" font-size="11" fill="#525d0b" text-anchor="start" font-weight="700">LANGUAGES</text>
+<text x="631" y="187" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Portuguese &amp; English</text>
+<rect x="26" y="220" width="848" height="32" fill="#f5dfb9" stroke="#a85d4f"/>
+<circle class="pulse" cx="40" cy="236" r="4" fill="#d0da39" stroke="#77751d"/>
+<text x="52" y="241" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">STATUS</text>
+<text x="118" y="241" font-family="Courier New, Liberation Mono, monospace" font-size="16" fill="#26060b" text-anchor="start">Learning &amp; developing myself.</text>
+<text x="862" y="241" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#380a12" text-anchor="end">[ IN PROGRESS ]</text>
+<path d="M26 268H874" stroke="#a85d4f"/>
+<path d="M349 285L349 638" stroke="#a85d4f"/>
+<text x="26" y="290" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700">02 / TOOLKIT.LOG</text>
+<text x="26" y="328" font-family="Georgia, Times New Roman, Liberation Serif, serif" font-size="30" fill="#26060b" text-anchor="start" font-style="italic" font-weight="700">Tools of the trade.</text>
+<text x="27" y="350" font-family="Courier New, Liberation Mono, monospace" font-size="13" fill="#380a12" text-anchor="start">Different tools for different ideas.</text>
+<text x="27" y="375" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">ENGINES</text>
+<rect x="27" y="384" width="84" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="37" y="402" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">Godot 4</text>
+<rect x="118" y="384" width="175" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="128" y="402" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">Unreal Engine 5.4</text>
+<text x="27" y="434" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">PROGRAMMING</text>
+<rect x="27" y="443" width="93" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="37" y="461" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">GDScript</text>
+<rect x="127" y="443" width="111" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="137" y="461" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">Blueprints</text>
+<rect x="245" y="443" width="75" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="255" y="461" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">Python</text>
+<rect x="27" y="476" width="111" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="37" y="494" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">JavaScript</text>
+<text x="27" y="526" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">WEB &amp; TOOLS</text>
+<rect x="27" y="535" width="56" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="37" y="553" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">HTML</text>
+<rect x="90" y="535" width="47" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="100" y="553" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">CSS</text>
+<rect x="144" y="535" width="47" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="154" y="553" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">Git</text>
+<rect x="198" y="535" width="75" height="27" fill="#d0da39" stroke="#858b25"/>
+<text x="208" y="553" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start">GitHub</text>
+<path d="M27 582H329" stroke="#a85d4f"/>
+<text x="27" y="605" font-family="Georgia, Times New Roman, Liberation Serif, serif" font-size="18" fill="#380a12" text-anchor="start" font-style="italic" font-weight="700">The more I know,</text>
+<text x="27" y="625" font-family="Georgia, Times New Roman, Liberation Serif, serif" font-size="18" fill="#380a12" text-anchor="start" font-style="italic" font-weight="700">the more I can make.</text>
+<text x="367" y="290" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700">03 / INTERESTS.LOG</text>
+<text x="367" y="328" font-family="Georgia, Times New Roman, Liberation Serif, serif" font-size="30" fill="#26060b" text-anchor="start" font-style="italic" font-weight="700">Down the rabbit hole.</text>
+<text x="369" y="350" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#380a12" text-anchor="start">Games were my starting point. I see no</text>
+<text x="369" y="368" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#380a12" text-anchor="start">particular reason why they should be my stopping point.</text>
+<text x="369" y="391" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">TECHNOLOGY</text>
+<text x="369" y="408" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Computer science · Software engineering</text>
+<text x="369" y="424" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Gameplay programming · Physics &amp; movement systems</text>
+<text x="369" y="440" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Web development</text>
+<text x="369" y="461" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">GAMES &amp; DESIGN</text>
+<text x="369" y="478" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Ludology · Game design &amp; analysis · Game feel</text>
+<text x="369" y="494" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">FPS &amp; level design · Modular weapon systems</text>
+<text x="369" y="510" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Interactive experiences · Game localisation</text>
+<text x="369" y="531" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">CREATIVE PURSUITS</text>
+<text x="369" y="548" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Creative writing · Storytelling · Worldbuilding</text>
+<text x="369" y="564" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Visual design · Photography · Fashion &amp; streetwear</text>
+<text x="369" y="580" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Modelling</text>
+<text x="369" y="601" font-family="Courier New, Liberation Mono, monospace" font-size="12" fill="#525d0b" text-anchor="start" font-weight="700">AWAY FROM THE KEYBOARD</text>
+<text x="369" y="618" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Épée fencing · Historical European Martial Arts (interest)</text>
+<text x="369" y="634" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#26060b" text-anchor="start">Languages</text>
+<path d="M26 650H874" stroke="#a85d4f"/>
+<rect x="26" y="663" width="848" height="31" fill="#f5dfb9" stroke="#a85d4f"/>
+<text x="37" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="13" fill="#380a12" text-anchor="start">felipe@dev:~$</text>
+<text x="151" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700">&gt;</text>
+<text x="169" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700" class="interest interest-0">Computer science &amp; software engineering</text>
+<text x="169" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700" class="interest interest-1">Gameplay, physics &amp; movement</text>
+<text x="169" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700" class="interest interest-2">Game design, analysis &amp; ludology</text>
+<text x="169" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="14" fill="#525d0b" text-anchor="start" font-weight="700" class="interest interest-3">Writing, storytelling &amp; creative freedom</text>
+<rect class="cursor" x="519" y="671" width="7" height="14" fill="#d0da39" stroke="#77751d"/>
+<text x="861" y="683" font-family="Courier New, Liberation Mono, monospace" font-size="13" fill="#26060b" text-anchor="end">./keep_creating.sh</text>
+</svg>
