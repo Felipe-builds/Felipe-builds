@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="43" viewBox="0 0 280 43" role="img" aria-labelledby="title desc">
+<title id="title">felipe@francodacosta.com</title>
+<desc id="desc">Email Felipe Costa</desc>
+<rect x="1" y="1" width="278" height="41" fill="#f5dfb9" stroke="#a85d4f"/>
+<rect x="1" y="1" width="4" height="41" fill="#ff5123"/>
+<text x="15" y="27" font-family="Courier New, Liberation Mono, monospace" font-size="15" fill="#26060b" text-anchor="start" font-weight="700">felipe@francodacosta.com</text>
+<text x="263" y="28" font-family="Courier New, Liberation Mono, monospace" font-size="22" fill="#525d0b" text-anchor="end">↗</text>
+</svg>
